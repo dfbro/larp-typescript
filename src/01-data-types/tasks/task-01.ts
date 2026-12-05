@@ -14,3 +14,26 @@
  * 3. Create the variable declarations using TypeScript.
  * 4. Display the student data using console.log.
  */
+
+type Score = {
+    assignmentsScore: number,
+    midtermExamScore: number,
+    finalExamScore: number,
+    attendanceScore: number
+}
+
+const name: string = "Nadia Putri"
+const id: string = "ST2026045";
+const score: Score = {
+    assignmentsScore: 88.5,
+    attendanceScore: 100,
+    finalExamScore: 91.5,
+    midtermExamScore: 84
+};
+
+const extracurricularActivities: Array<string> = ["RandomActivity"]
+
+console.log(name)
+console.log(id)
+console.log(score)
+console.log(extracurricularActivities)
